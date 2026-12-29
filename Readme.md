@@ -1,6 +1,6 @@
 # AlphaFold monomer v2.0 sequence extraction
 
-This package extracts amino acid sequences of a given length based on a pLDDT threshold value. In addition, this package can be used to pull partial descriptive information from PDB files.
+This package extracts amino acid sequences of a given length based on a pLDDT threshold value. In addition, this package can be used to pull partial descriptive information from PDB files. This can be used to extract sequences predicted to be disordered. 
 
 pLDDT (predicted Local Distance Difference Test) is the per-residue confidence score, from 0 to 100, that AlphaFold stores in the temperature factor column of each `ATOM` record. PDB (Protein Data Bank) is the text file format that holds the predicted structure.
 
