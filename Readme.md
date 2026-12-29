@@ -166,6 +166,11 @@ AlphaFold data, copyright (2021) DeepMind Technologies Limited, is available und
 
 Jumper J, Evans R, Pritzel A, et al. Highly accurate protein structure prediction with AlphaFold. Nature 596, 583 (2021). [doi:10.1038/s41586-021-03819-2](https://doi.org/10.1038/s41586-021-03819-2)
 
+## Authors
+
+- Igor Ratgauzer
+- Sofia Ratgauzer
+
 ## License
 
 This project is distributed under the Creative Commons Attribution 4.0 International license. See [LICENSE](LICENSE).
